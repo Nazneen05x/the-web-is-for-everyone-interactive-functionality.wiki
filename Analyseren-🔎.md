@@ -2,12 +2,12 @@
 WEEK 1: THE-WEB-IS-FOR-EVERYONE-INTERACTIVE-FUNCTIONALITY 🥚
 
 **Analyseren:**
-* User story uitkiezen
+* User story uitkiezen ✔️
 * Api (data) bestuderen 
 
 **Ontwerpen:**
 * Wireflow (core-functionalty)
-* Figma
+* Figma ✔️
 * Break-down schets
 
 **Bouwen:**
