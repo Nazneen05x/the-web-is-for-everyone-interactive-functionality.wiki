@@ -21,6 +21,6 @@ WEEK 1: THE-WEB-IS-FOR-EVERYONE-INTERACTIVE-FUNCTIONALITY 🥚
 
 ## User story 👥
 
-Ik heb user story nummer 3 gekozen, in mijn read me kan je meer lezen over het user story.
+Ik heb gekozen voor user story nummer 3, in mijn read me kan je meer lezen over het user story.
 
 > Als ouder wil ik een vragenlijst kunnen invullen, om advies te krijgen over welke product en stappenplan mijn kind kan volgen
