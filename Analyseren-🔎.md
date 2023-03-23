@@ -19,6 +19,7 @@ WEEK 1: THE-WEB-IS-FOR-EVERYONE-INTERACTIVE-FUNCTIONALITY 🥚
 
 **Testen:**
 * Verschillende webbrowser (safari en chrome) gebruiken om de code te testen wat ik codeer
+* Notitie achter laten
 
 ## User story 👥
 
