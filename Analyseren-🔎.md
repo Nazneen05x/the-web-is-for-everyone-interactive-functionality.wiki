@@ -17,7 +17,7 @@ WEEK 1: THE-WEB-IS-FOR-EVERYONE-INTERACTIVE-FUNCTIONALITY 🥚
 * Webhost vinden die mijn website online kan publiceren
 
 **Testen:**
-* Verschillende webbrowser gebruiken om de code te testen wat ik codeer
+* Verschillende webbrowser (safari en chrome) gebruiken om de code te testen wat ik codeer
 
 ## User story 👥
 
