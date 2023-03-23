@@ -20,3 +20,7 @@ WEEK 1: THE-WEB-IS-FOR-EVERYONE-INTERACTIVE-FUNCTIONALITY 🥚
 * Verschillende webbrowser gebruiken om de code te testen wat ik codeer
 
 ## User story 👥
+
+Ik heb user story nummer 3 gekozen, in mijn read me kan je meer lezen over het user story.
+
+> Als ouder wil ik een vragenlijst kunnen invullen, om advies te krijgen over welke product en stappenplan mijn kind kan volgen
