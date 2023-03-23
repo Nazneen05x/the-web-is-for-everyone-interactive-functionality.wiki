@@ -27,5 +27,6 @@ Ik heb gekozen voor user story nummer 3, in mijn read me kan je meer lezen over 
 
 ## REST API 👩🏾‍💻
 Ik heb gekeken wat voor data (informatie) er allemaal in de api staat. Er is nog geen data voor de user story. Er is alleen data om een notitie achter te laten voor de gemaakte website (overzichtspagina). Het doel voor de eerste week is dat een ouder een notitie, kan achter laten op de website (overzichtspagina).
+
 <img width="700" alt="Scherm­afbeelding 2023-03-23 om 22 10 21" src="https://user-images.githubusercontent.com/112861261/227362703-1df9158a-b316-4e11-b5e9-9b872fba59d4.png">
 
