@@ -1,6 +1,5 @@
 > Het doel van deze opdracht (sprint) is te leren hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van Progressive Enhancement zodat het voor iedereen toegankelijk is.
 # Sprintplanning 💟
-WEEK 1: THE-WEB-IS-FOR-EVERYONE-INTERACTIVE-FUNCTIONALITY 🥚
 
 **Analyseren:**
 * User story uitkiezen ✔️
