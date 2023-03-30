@@ -6,7 +6,7 @@
 * Api (data) bestuderen ✔️
 
 **Ontwerpen:**
-* Wireflow (core-functionalty)
+* Wireflow 
 * Figma ✔️
 * Break-down schets
 
