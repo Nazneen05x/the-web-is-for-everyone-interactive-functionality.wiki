@@ -7,7 +7,7 @@ Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en E
 <img src="https://user-images.githubusercontent.com/112861261/230410566-5473b847-c0b1-4744-b121-84ad66d2188d.jpg" width="700">
 
 ## Figma 🖼️ 
-<img width="500" alt="Scherm­afbeelding 2023-04-06 om 09 36 07" src="https://user-images.githubusercontent.com/112861261/230410302-99cac51c-fc51-485f-8a72-d9986a9934e7.png">
+<img width="700" alt="Scherm­afbeelding 2023-04-06 om 09 36 07" src="https://user-images.githubusercontent.com/112861261/230410302-99cac51c-fc51-485f-8a72-d9986a9934e7.png">
 
 
 
