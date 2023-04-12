@@ -3,9 +3,10 @@ Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en E
 
 # WEEK 1: THE-WEB-IS-FOR-EVERYONE-INTERACTIVE-FUNCTIONALITY 🥚
 
-
+## Wireflow 🙌🏾 - Core-functionalty
 ![Naamloze notebook-14](https://user-images.githubusercontent.com/112861261/230410566-5473b847-c0b1-4744-b121-84ad66d2188d.jpg)
 
+## Figma 🖼️ 
 <img width="746" alt="Scherm­afbeelding 2023-04-06 om 09 36 07" src="https://user-images.githubusercontent.com/112861261/230410302-99cac51c-fc51-485f-8a72-d9986a9934e7.png">
 
 
@@ -13,6 +14,8 @@ Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en E
 
 
 # WEEK 2: THE-WEB-IS-FOR-EVERYONE-INTERACTIVE-FUNCTIONALITY 🥚
+
+## Wireflow ✨ - Core-functionalty
 
 ![Naamloze notebook-17 2](https://user-images.githubusercontent.com/112861261/230409986-0280c714-687c-4d99-ae0b-84049746d857.jpg)
 
