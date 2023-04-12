@@ -39,4 +39,10 @@ Hieronder zie je hoe de formulier is gemaakt en hoe de notities worden weergeven
 
 # Disable Javascript:
 
-Het doel van deze sprint is het toeppasen van Progressive enhancement. Ik heb Progressive enhancement toegepast op het formulier. Ik heb een body.js-enabled element gebruikt om mijn formulier te laten werken, wanneer er geen verbinding is met Javascript. Om het formulier tevoorschijn te krijgen moet je klikken op de kruis (knop), de klik functie is gemaakt met Javascript. Wanneer een browser geen verbinding maakt met Javascript of niet ondersteund wordt door Javascript, kan je het formulier niet te voorschijn laten komen met de knop (kruis). Daarom heb ik de body.js-enabled element geimplementeerd, het formulier is dan altijd in gebruik.
+Het doel van deze sprint is het toeppasen van Progressive enhancement. Ik heb Progressive enhancement toegepast op het formulier. Ik heb een body.js-enabled element gebruikt om mijn formulier te laten werken, wanneer er geen verbinding is met Javascript. Om het formulier tevoorschijn te krijgen moet je klikken op de kruis (knop), de klik functie is gemaakt met Javascript. Wanneer een browser geen verbinding maakt met Javascript of niet ondersteund wordt door Javascript, kun je het formulier niet te voorschijn laten komen met de knop (kruis). Daarom heb ik de body.js-enabled element geimplementeerd, het formulier is dan altijd in gebruik.
+
+## Script.js:
+<img width="700" alt="Scherm­afbeelding 2023-04-12 om 22 19 08" src="https://user-images.githubusercontent.com/112861261/231575040-c32797e1-8c69-47ab-ac82-27ad42cb8ec5.png">
+
+## style.css:
+<img width="600" alt="Scherm­afbeelding 2023-04-12 om 22 21 06" src="https://user-images.githubusercontent.com/112861261/231575489-0c758f9a-d219-421f-924f-2edb7b73c9fa.png">
