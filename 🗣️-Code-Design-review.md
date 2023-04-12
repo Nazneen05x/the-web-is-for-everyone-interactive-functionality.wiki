@@ -23,3 +23,6 @@ Helaas was ik deze sprint niet aanwezig bij een Code/design review. Ik heb wel a
 # Sprint review Vini Mini🥚: 
 
 > Bekijk hier de feedback die ik heb ontvangen: https://github.com/Nazneen05x/the-web-is-for-everyone-interactive-functionality/issues/17
+
+<img width="700" alt="Scherm­afbeelding 2023-04-06 om 10 12 56" src="https://user-images.githubusercontent.com/112861261/231587514-559767a1-de74-4d04-8308-5d8df2098ccd.png">
+
