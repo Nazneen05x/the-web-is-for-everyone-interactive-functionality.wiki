@@ -1,4 +1,4 @@
-Helaas was ik deze sprint niet aanwezig bij een Code/design review. Ik heb wel aan een paar klasgenoten gevraagd om feedback te geven op mijn gemaakte werk.
+Helaas was ik deze sprint niet aanwezig bij een Code/design review. Ik heb wel aan een paar klasgenoten gevraagd om feedback te geven op mijn gemaakte werk. Wel was ik aanwezig bij de sprint review met de opdrachtgever en retrospect.
 
 
 ## Verwerkte issues:
@@ -20,3 +20,6 @@ Helaas was ik deze sprint niet aanwezig bij een Code/design review. Ik heb wel a
 
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 23 13 22" src="https://user-images.githubusercontent.com/112861261/231586433-bb3d7350-5499-4587-bd0b-5216623eea19.png">
 
+# Sprint review Vini Mini🥚: 
+
+> Bekijk hier de feedback die ik heb ontvangen: https://github.com/Nazneen05x/the-web-is-for-everyone-interactive-functionality/issues/17
