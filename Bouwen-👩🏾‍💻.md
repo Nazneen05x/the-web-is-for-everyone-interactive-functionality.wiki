@@ -25,3 +25,14 @@ Deze drie codes, zorgt ervoor dat het posten van een notitie lukt.
 
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 21 38 49" src="https://user-images.githubusercontent.com/112861261/231566516-50cdac18-9d50-4096-a38e-45caa85b54dd.png">
 
+# Formulier - Notities 🗒️
+Hieronder zie je hoe de formulier is gemaakt en hoe de notities worden weergeven. Deze twee codes staan in mijn Index.ejs.
+
+## Formulier:
+
+<img width="700" alt="Scherm­afbeelding 2023-04-12 om 21 43 34" src="https://user-images.githubusercontent.com/112861261/231567630-094d03c3-8b47-47b1-b2df-99ce8e28ccc7.png">
+
+
+## Notities:
+
+<img width="822" alt="Scherm­afbeelding 2023-04-12 om 21 42 39" src="https://user-images.githubusercontent.com/112861261/231567413-3c28972e-fe4e-4f7e-8cf2-da91da85190c.png">
