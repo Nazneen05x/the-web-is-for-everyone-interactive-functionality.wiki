@@ -14,4 +14,9 @@ Helaas was ik deze sprint niet aanwezig bij een Code/design review. Ik heb wel a
 
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 23 12 07" src="https://user-images.githubusercontent.com/112861261/231586207-b2d58b56-0393-4713-b412-deec35aa3b2b.png">
 
+## Gekregen issues:
+
+> Bekijk hier: https://github.com/Nazneen05x/the-web-is-for-everyone-interactive-functionality/issues
+
+<img width="700" alt="Scherm­afbeelding 2023-04-12 om 23 13 22" src="https://user-images.githubusercontent.com/112861261/231586433-bb3d7350-5499-4587-bd0b-5216623eea19.png">
 
